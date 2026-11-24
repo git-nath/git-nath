@@ -1,4 +1,4 @@
-# Hi, I'm Nath
+# Hi, I'm Natinael Eniyew
 
 Fourth-year Software Engineering student seeking internship opportunities. I build software projects across desktop, web, and Android, and I’m interested in applying my skills to practical engineering work.
 
