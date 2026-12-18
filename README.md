@@ -1,4 +1,6 @@
 # Hi, I'm Natinael Eniyew
+## Portfolio
+https://git-nath.github.io/natinael-eniyew.github.io/
 
 Fourth-year Software Engineering student seeking internship opportunities. I build software projects across desktop, web, and Android, and I’m interested in applying my skills to practical engineering work.
 
