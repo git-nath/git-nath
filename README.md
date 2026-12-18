@@ -4,13 +4,13 @@ Fourth-year Software Engineering student seeking internship opportunities. I bui
 
 ## Projects
 
-- [YouTube Clip Downloader](https://github.com/git-nath/youtube-clip-downloader)  
-  A Windows desktop app for selecting and downloading sections of online videos. It supports format selection, timestamp-based clipping, splitting a range into multiple clips, and download history.  
-  **Technologies:** Python, Tkinter, yt-dlp, FFmpeg
-
 - [StatusMonkey Lead Finder](https://github.com/git-nath/statusmonkey-lead-finder)  
   A web app that scans Reddit posts for potential leads related to website uptime monitoring. It scores posts using keyword matches and tracks lead information in a PostgreSQL database.  
   **Technologies:** Python, Flask, PostgreSQL, HTML, CSS, JavaScript
+
+- [YouTube Clip Downloader](https://github.com/git-nath/youtube-clip-downloader)  
+  A Windows desktop app for selecting and downloading sections of online videos. It supports format selection, timestamp-based clipping, splitting a range into multiple clips, and download history.  
+  **Technologies:** Python, Tkinter, yt-dlp, FFmpeg
 
 - [HomeBridge Telegram Mini App](https://github.com/git-nath/homebridge-telegram-mini-app)  
   A Telegram Mini App that connects renters with brokers, with rental listings, renter and broker modes, and viewing requests.  
